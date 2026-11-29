@@ -172,5 +172,7 @@ B.Tech | Aspiring Data Analyst
 Skills: SQL | Microsoft Excel | Data Analysis | Data Visualization
 
 ---
+## Dashboard Preview
 
+![Prime Cart Abandonment Dashboard](Screenshot%202026-11-29%20174558.png)
 *This project is an independent analytical case study based on an e-commerce shopping session dataset. It is not an official Amazon project and does not represent Amazon's internal business data.*
