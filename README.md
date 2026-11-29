@@ -148,7 +148,7 @@ Focus recovery campaigns on carts worth $50 or more, prioritizing Direct and Org
 
 - Cleaned dataset with data preparation and cleaning documentation.
 - SQL query file containing analytical queries.
-- Excel dashboard with KPI cards and visualizations.
+- Includes raw and cleaned datasets, data cleaning log, individual analysis sheets, KPI calculations, PivotTable analysis, and the final interactive dashboard.
 - Business summary containing key findings and actionable recommendations.
 
 ## 📌 Key Learnings
